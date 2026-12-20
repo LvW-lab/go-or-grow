@@ -1,0 +1,14 @@
+# data, references and outputs are not tracked
+data/
+ref/
+results/
+logs/
+*.rds
+
+# R / Python clutter
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.DS_Store
