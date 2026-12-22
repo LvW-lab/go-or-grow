@@ -1,7 +1,5 @@
 # go-or-grow
 
-Analysis code for the paper *[title, authors, journal/DOI to be added]*.
-
 This repository tests the "go-or-grow" hypothesis in glioblastoma: that invading tumour cells proliferate less than cells in the tumour core. It uses three independent datasets:
 
 | Arm | Data | Scripts |
